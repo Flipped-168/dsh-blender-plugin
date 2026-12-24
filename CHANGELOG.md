@@ -85,6 +85,11 @@
 - `DSH_BLENDER_DNN` 只接受 `on/true/1` 与 `off/false/0`，其它值忽略并报 `dnn_env_invalid`；`DSH_BLENDER_PLUGIN_CONFIG` 只序列化非默认键，不再用旧默认值遮蔽 home 配置。
 - `vision_pass` 增加预算：单 PNG ≤ 256 MiB、单 manifest ≤ 8 MiB、每次调用 4×10^8 像素与 60 s，超限返回 `vision_pass_budget_exceeded`，意外错误返回 `vision_pass_failed`。
 
+## v3.1.0-alpha.2.1（2026-12-24）
+
+- 插件随包提供建模技能 R54。此版本沿用 Blender Bridge 2.1.1 和协议 13。
+- 建模技能 R54 更新参考图还原 SOP 与验收清单，将长篇配方拆到 `HANDBOOK.md`，补充实物建模、静态场景和摄影指引。随包脚本支持检查剖面、支承、整机连通和多处接点，分区测线保留间隙、重叠和不确定项。独立安装脚本同步下载分册和检查脚本。
+
 ## v3.1.0-alpha.1（2026-11-09）
 
 - 首个 3.1 预发布：Gateway 单端点与 addon 反向连接、virtual-gui、作业队列、六工具面与 extension 包进入 alpha；最终 3.1.0 仍待 vision/OpenCV/资产库等后续 change 完成。

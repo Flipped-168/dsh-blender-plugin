@@ -11,7 +11,7 @@ DSH × Blender connects DeepSeek Harness to Blender so an agent can build, inspe
 25 commands · 26 wire · protocol 13
 <!-- dsh:counts:addon:end -->
 <!-- dsh:counts:version:start -->
-plugin 3.1.0-alpha.2 · addon 2.1.1
+plugin 3.1.0-alpha.2.1 · addon 2.1.1
 <!-- dsh:counts:version:end -->
 
 ## Contents
@@ -61,11 +61,11 @@ This is the supported installation path. It does not require `git clone`, `npm c
 
    - **DSH Web or DSH TUI:** install into the profile you actually run:
 
-         dsh plugin --profile <profile> add dsh-blender-plugin@3.1.0-alpha.2
+         dsh plugin --profile <profile> add dsh-blender-plugin@3.1.0-alpha.2.1
 
      Then restart DSH in step 3.
 
-   - **DSH Desktop:** open the Plugins page and install the bundle `dsh-blender-plugin@3.1.0-alpha.2`. DSH Desktop applies the bundle from the Plugins page and does not need a DSH restart.
+   - **DSH Desktop:** open the Plugins page and install the bundle `dsh-blender-plugin@3.1.0-alpha.2.1`. DSH Desktop applies the bundle from the Plugins page and does not need a DSH restart.
 
 3. **Restart DSH (DSH Web and DSH TUI only).** If you installed from the DSH Desktop Plugins page, skip this step.
 
@@ -89,7 +89,7 @@ Copy this prompt into an agent that can run commands:
     ), disable it; do not uninstall the user's other addons and
     do not ask them to.
     Then install the DSH × Blender plugin from npm for my DSH profile:
-    dsh plugin --profile <profile> add dsh-blender-plugin@3.1.0-alpha.2
+    dsh plugin --profile <profile> add dsh-blender-plugin@3.1.0-alpha.2.1
     Read docs/AI-安装提示词.md first, follow it exactly,
     and finish with the acceptance check: doctor must return kind=ok for the
     GUI route, or a blender_run headless submit + wait must return outputs for the headless-only route.
@@ -211,7 +211,7 @@ On Windows and Linux the Gateway can launch an isolated Blender GUI for the agen
 - Third-party checklist: [docs/给第三方的安装清单.md](docs/给第三方的安装清单.md)
 - DSH upgrade compatibility: [docs/DSH-更新适配.md](docs/DSH-更新适配.md)
 - Architecture: [docs/architecture.md](docs/architecture.md)
-- Modeling skill: [skills/blender-modeling/](skills/blender-modeling/)
+- [R54 modeling skill](skills/blender-modeling/) with a [reference image workflow](skills/blender-modeling/references/参考图通用还原SOP.md), [hands-on modeling guide](skills/blender-modeling/references/实物建模实战.md) and [handbook](skills/blender-modeling/HANDBOOK.md)
 - Release notes: [GitHub Releases](https://github.com/sixtysevenlf/dsh-blender-plugin/releases) and [CHANGELOG.md](CHANGELOG.md)
 
 ## Troubleshooting
